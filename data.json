@@ -1,6 +1,16 @@
 {
- "offset": 769517727,
- "advertisers": {},
+ "offset": 769517733,
+ "advertisers": {
+  "tel:79612658754": {
+   "name": "тел. +79612658754",
+   "accounts": [
+    "tel:79612658754"
+   ],
+   "limit": 1,
+   "window": 22.0,
+   "gap": 0
+  }
+ },
  "posts": [],
  "chats": {},
  "notify_all": false
