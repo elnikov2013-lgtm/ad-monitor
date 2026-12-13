@@ -1,5 +1,5 @@
 {
- "offset": 769517733,
+ "offset": 769517743,
  "advertisers": {
   "tel:79612658754": {
    "name": "тел. +79612658754",
@@ -9,9 +9,41 @@
    "limit": 1,
    "window": 22.0,
    "gap": 0
+  },
+  "tel:380953958788": {
+   "name": "тел. +380953958788",
+   "accounts": [
+    "tel:380953958788"
+   ],
+   "limit": 1,
+   "window": 22.0,
+   "gap": 0
+  },
+  "tel:79285635656": {
+   "name": "тел. +79285635656",
+   "accounts": [
+    "tel:79285635656"
+   ],
+   "limit": 1,
+   "window": 22.0,
+   "gap": 0
+  },
+  "tel:380632279505": {
+   "name": "тел. +380632279505",
+   "accounts": [
+    "tel:380632279505"
+   ],
+   "limit": 1,
+   "window": 22.0,
+   "gap": 0
   }
  },
  "posts": [],
- "chats": {},
- "notify_all": false
+ "chats": {
+  "-1002131359667": {
+   "title": "Отказники Шереметьево",
+   "username": "otkazniki_ukr"
+  }
+ },
+ "notify_all": true
 }
