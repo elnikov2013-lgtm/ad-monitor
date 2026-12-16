@@ -1,5 +1,5 @@
 {
- "offset": 769517830,
+ "offset": 769517917,
  "advertisers": {
   "tel:79612658754": {
    "name": "тел. +79612658754",
@@ -86,6 +86,46 @@
    "ts": 1797281941,
    "violation": true,
    "link": "https://t.me/otkazniki_ukr/300780"
+  },
+  {
+   "adv": "tel:79612658754",
+   "chat": -1002131359667,
+   "msg": 300810,
+   "ts": 1797329416,
+   "violation": true,
+   "link": "https://t.me/otkazniki_ukr/300810"
+  },
+  {
+   "adv": "tel:380953958788",
+   "chat": -1002131359667,
+   "msg": 300822,
+   "ts": 1797337276,
+   "violation": true,
+   "link": "https://t.me/otkazniki_ukr/300822"
+  },
+  {
+   "adv": "tel:79612658754",
+   "chat": -1002131359667,
+   "msg": 300835,
+   "ts": 1797352242,
+   "violation": true,
+   "link": "https://t.me/otkazniki_ukr/300835"
+  },
+  {
+   "adv": "tel:380632279505",
+   "chat": -1002131359667,
+   "msg": 300872,
+   "ts": 1797365634,
+   "violation": false,
+   "link": "https://t.me/otkazniki_ukr/300872"
+  },
+  {
+   "adv": "tel:380953958788",
+   "chat": -1002131359667,
+   "msg": 300875,
+   "ts": 1797368341,
+   "violation": true,
+   "link": "https://t.me/otkazniki_ukr/300875"
   }
  ],
  "chats": {
