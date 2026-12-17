@@ -1,5 +1,5 @@
 {
- "offset": 769518091,
+ "offset": 769518104,
  "advertisers": {
   "tel:79612658754": {
    "name": "тел. +79612658754",
@@ -182,6 +182,14 @@
    "ts": 1797525206,
    "violation": true,
    "link": "https://t.me/otkazniki_ukr/301048"
+  },
+  {
+   "adv": "tel:380953958788",
+   "chat": -1002131359667,
+   "msg": 301061,
+   "ts": 1797541358,
+   "violation": true,
+   "link": "https://t.me/otkazniki_ukr/301061"
   }
  ],
  "chats": {
