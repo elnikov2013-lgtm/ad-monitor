@@ -1,24 +1,6 @@
 {
- "offset": 769518178,
+ "offset": 769518193,
  "advertisers": {
-  "tel:79612658754": {
-   "name": "тел. +79612658754",
-   "accounts": [
-    "tel:79612658754"
-   ],
-   "limit": 1,
-   "window": 22.0,
-   "gap": 0
-  },
-  "tel:380953958788": {
-   "name": "тел. +380953958788",
-   "accounts": [
-    "tel:380953958788"
-   ],
-   "limit": 1,
-   "window": 22.0,
-   "gap": 0
-  },
   "tel:79285635656": {
    "name": "тел. +79285635656",
    "accounts": [
@@ -40,38 +22,6 @@
  },
  "posts": [
   {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 300724,
-   "ts": 1797195732,
-   "violation": false,
-   "link": "https://t.me/otkazniki_ukr/300724"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 300741,
-   "ts": 1797243017,
-   "violation": false,
-   "link": "https://t.me/otkazniki_ukr/300741"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 300744,
-   "ts": 1797248231,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300744"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 300761,
-   "ts": 1797265833,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300761"
-  },
-  {
    "adv": "tel:380632279505",
    "chat": -1002131359667,
    "msg": 300777,
@@ -80,148 +30,12 @@
    "link": "https://t.me/otkazniki_ukr/300777"
   },
   {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 300780,
-   "ts": 1797281941,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300780"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 300810,
-   "ts": 1797329416,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300810"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 300822,
-   "ts": 1797337276,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300822"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 300835,
-   "ts": 1797352242,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300835"
-  },
-  {
    "adv": "tel:380632279505",
    "chat": -1002131359667,
    "msg": 300872,
    "ts": 1797365634,
    "violation": false,
    "link": "https://t.me/otkazniki_ukr/300872"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 300875,
-   "ts": 1797368341,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300875"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 300938,
-   "ts": 1797415809,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300938"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 300957,
-   "ts": 1797426834,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300957"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 300962,
-   "ts": 1797438769,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300962"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 300981,
-   "ts": 1797454741,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/300981"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 301033,
-   "ts": 1797502212,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/301033"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 301043,
-   "ts": 1797513986,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/301043"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 301048,
-   "ts": 1797525206,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/301048"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 301061,
-   "ts": 1797541358,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/301061"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 301086,
-   "ts": 1797588616,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/301086"
-  },
-  {
-   "adv": "tel:79612658754",
-   "chat": -1002131359667,
-   "msg": 301113,
-   "ts": 1797611460,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/301113"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 301133,
-   "ts": 1797626379,
-   "violation": false,
-   "link": "https://t.me/otkazniki_ukr/301133"
-  },
-  {
-   "adv": "tel:380953958788",
-   "chat": -1002131359667,
-   "msg": 301135,
-   "ts": 1797627656,
-   "violation": true,
-   "link": "https://t.me/otkazniki_ukr/301135"
   }
  ],
  "chats": {
