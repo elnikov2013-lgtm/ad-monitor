@@ -1,5 +1,5 @@
 {
- "offset": 769518341,
+ "offset": 769518370,
  "advertisers": {
   "tel:79285635656": {
    "name": "тел. +79285635656",
@@ -18,6 +18,15 @@
    "limit": 1,
    "window": 22.0,
    "gap": 0
+  },
+  "miatransmissia": {
+   "name": "@MiaTransmissia",
+   "accounts": [
+    "miatransmissia"
+   ],
+   "limit": 1,
+   "window": 12.0,
+   "gap": 8.0
   }
  },
  "posts": [
